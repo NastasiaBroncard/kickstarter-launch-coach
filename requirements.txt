@@ -1,9 +1,0 @@
-scikit-learn==1.9.1
-pandas
-numpy
-pyarrow
-joblib
-sentence-transformers
-streamlit
-openai
-python-dotenv
